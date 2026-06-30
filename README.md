@@ -47,8 +47,8 @@ The repository runs out of the box with a realistic synthetic ACN-style dataset,
 ## Quick Start
 
 ```bash
-cd outputs/carbon-aware-ev-charging-optimizer
-PYTHONPATH=src /Users/emanuel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 -m ev_charging_optimizer.cli --demo
+python -m pip install -e .
+PYTHONPATH=src python -m ev_charging_optimizer.cli --demo
 ```
 
 By default, the ML-MPC controller uses validation-calibrated conformal guardrails: it adds a one-sided energy under-prediction buffer and advances predicted departure deadlines using a one-sided dwell-time over-prediction buffer. This avoids calibrating safety margins on the final test period and makes the controller more conservative about driver service.
@@ -182,7 +182,7 @@ paper.md          methodology and findings
 The project includes pytest-compatible tests plus a tiny fallback runner for environments where pytest is unavailable:
 
 ```bash
-/Users/emanuel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 tests/run_tests.py
+python tests/run_tests.py
 ```
 
 ## Research Context

@@ -42,4 +42,3 @@ The main public outputs are:
 - `reports/acn_phase3_egrid_camx_service_guard/model_benchmark.csv`
 - `reports/acn_phase3_egrid_camx_service_guard/figures/`
 - `paper.md`
-- `assets/linkedin_carousel/`
