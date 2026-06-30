@@ -1,0 +1,13 @@
+model,split,target,mae,r2
+historical_baseline,validation,energy_kwh,6.470336430236888,0.044778219156968224
+historical_baseline,validation,parking_duration_min,205.5272554389377,-0.1193161085403589
+historical_baseline,validation,charging_duration_min,111.73008162407596,0.07507391518857776
+historical_baseline,test,energy_kwh,6.961044257168434,0.018900359607009642
+historical_baseline,test,parking_duration_min,217.00090549015312,-0.03828735496892022
+historical_baseline,test,charging_duration_min,120.4962962818599,-0.002510331063998672
+ml_model,validation,energy_kwh,3.3677143720050458,0.6614170075195607
+ml_model,validation,parking_duration_min,130.2135119629569,0.2517822584260403
+ml_model,validation,charging_duration_min,91.3500772671063,0.25381395170959997
+ml_model,test,energy_kwh,3.433197998417407,0.648874556432438
+ml_model,test,parking_duration_min,141.3913646076399,0.26449356831553517
+ml_model,test,charging_duration_min,97.78733338360037,0.21066297709225978
